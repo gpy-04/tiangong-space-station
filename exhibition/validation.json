@@ -1,9 +1,9 @@
 {
   "passed": true,
-  "date": "2026-11-24T05:42:41.612Z",
-  "historyCount": 20,
+  "date": "2026-12-04T01:15:31.449Z",
+  "historyCount": 21,
   "localCount": 4,
-  "photoCount": 20,
+  "photoCount": 21,
   "museumMode": "illustrated-scroll",
   "photoAttributionVisible": false,
   "chapters": [
@@ -23,7 +23,8 @@
   "errors": [],
   "network": [],
   "checks": [
-    "20 项历史成就各配一张真实影像，内嵌图片全部解码成功，纵向滚轮自然阅读",
+    "21 项历史成就各配一张真实影像，内嵌图片全部解码成功，纵向滚轮自然阅读",
+    "神舟二十四号仅显示真实发射图片，图片可放大，历史馆无视频入口",
     "图片点击放大与 Esc 关闭正常，页面不列图片出处且保留阅读位置",
     "杭州目录定位准确，返回历史馆保留阅读位置",
     "空间站透视、爆炸与舱内相机键盘移动",
@@ -35,10 +36,10 @@
   "inspect": {
     "chapter": "station",
     "museumMode": "illustrated-scroll",
-    "historyCount": 20,
-    "photoCount": 20,
+    "historyCount": 21,
+    "photoCount": 21,
     "localCount": 4,
-    "museumScroll": 11324,
+    "museumScroll": 11849,
     "loaded": {
       "station": true,
       "rocket": true

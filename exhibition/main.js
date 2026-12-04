@@ -12,7 +12,7 @@ const periods=[
  {id:'beginnings',name:'从起步到载人',range:'1956 — 2008',until:2008},
  {id:'further',name:'向更远处探索',range:'2010 — 2019',until:2019},
  {id:'home',name:'建起太空家园',range:'2020 — 2022',until:2022},
- {id:'future',name:'奔向新的可能',range:'2023 — 2025',until:2025}
+ {id:'future',name:'奔向新的可能',range:'2023 — 2026',until:2026}
 ];
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 

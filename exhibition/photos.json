@@ -218,5 +218,16 @@
     "originalSHA256": "6b281059e50d0f65c83d4583e1b3dc071d1dacefe7fbbfe276a9d0ebc5ac8573",
     "width": 800,
     "height": 328
+  },
+  "shenzhou24": {
+    "file": "assets/photos/shenzhou24.webp",
+    "caption": "2026 年 11 月 25 日，神舟二十四号载人飞船发射现场",
+    "credit": "新华社",
+    "kind": "新华社发射现场配图（原报道封面）",
+    "sourcePage": "https://www3.xinhuanet.com/politics/20261125/53820ceddb5d4087aa12a23453678d03/c.html",
+    "original": "https://vodpub6.v.news.cn/yqfbzx-original/20261125/image/124f6713-40e6-4852-aa7e-868850e29a46.jpg",
+    "originalSHA256": "94d266ddc7812c1dd75308113a21c2f3ca6857fd0f9777dd15234c7bbe701aa7",
+    "width": 572,
+    "height": 1017
   }
 }
