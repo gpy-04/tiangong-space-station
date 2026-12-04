@@ -19,3 +19,5 @@ body:not([data-chapter="museum"]) .skip-link{display:none}
 @media(max-height:700px){.history-index{position:static}}
 @media(max-width:600px){.history-intro{padding-top:26px}.history-intro h1{font-size:42px;margin:26px 0 18px}.history-scroll-hint{margin-top:18px}.history-layout{padding-top:24px}.history-index{padding-bottom:22px;margin-bottom:26px}#museumContents a{min-height:33px;padding:6px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:900px){.chapters{min-width:0;overflow-x:auto;scrollbar-width:none}.chapters button{flex-shrink:0;padding:0 10px;gap:6px;font-size:10px}.chapters button span{font-size:8px}}
+@media(max-width:400px){.chapters button{padding:0 7px;font-size:9px;letter-spacing:0;gap:4px}}

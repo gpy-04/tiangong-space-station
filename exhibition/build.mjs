@@ -10,6 +10,10 @@ const liveLaunch=workspace+'/长征十号互动科普.html';
 if(fs.existsSync(liveLaunch))fs.copyFileSync(liveLaunch,dir+'/assets/launch.html');
 const launch=fs.readFileSync(dir+'/assets/launch.html','utf8');
 const station=fs.readFileSync(stationRoot+'/index.html','utf8');
+// Fourth chapter owns its state and WebGL lifecycle; all assets remain offline.
+const gameBundle=await esbuild.build({entryPoints:[dir+'/command/game.js'],bundle:true,nodePaths:[deps],loader:{'.webp':'dataurl'},format:'iife',target:'es2022',minify:true,write:false,legalComments:'none'});
+const command=fs.readFileSync(dir+'/command/shell.html','utf8').replace('/* CSS */',()=>fs.readFileSync(dir+'/command/style.css','utf8')).replace('/* JS */',()=>gameBundle.outputFiles[0].text.replace(/<\/script/gi,'<\\/script'));
+fs.writeFileSync(dir+'/command/index.html',command);
 const result=await esbuild.build({entryPoints:[dir+'/main.js'],bundle:true,nodePaths:[deps],format:'iife',target:'es2022',minify:true,write:false,legalComments:'none'});
 const font=fs.readFileSync(deps+'/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2').toString('base64');
 const mono=fs.readFileSync(deps+'/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2').toString('base64');
@@ -20,7 +24,7 @@ let html=fs.readFileSync(dir+'/shell.html','utf8')
  .replace('/* HERO PHOTO */',()=>photos.station.data)
  .replace('/* FONTS */',()=>`@font-face{font-family:Inter;src:url(data:font/woff2;base64,${font});font-weight:100 900;font-display:swap}@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,${mono});font-display:swap}`)
  .replace('/* STYLES */',()=>fs.readFileSync(dir+'/style.css','utf8'))
- .replace('/* LAUNCH */',()=>encode(launch)).replace('/* STATION */',()=>encode(station))
+ .replace('/* LAUNCH */',()=>encode(launch)).replace('/* STATION */',()=>encode(station)).replace('/* COMMAND */',()=>encode(command))
  .replace('/* BRIDGE */',()=>encode(fs.readFileSync(dir+'/embed.js','utf8')))
  .replace('/* EMBED STYLES */',()=>encode(fs.readFileSync(dir+'/embed.css','utf8')))
  .replace('/* PHOTOS */',()=>encode(photos))

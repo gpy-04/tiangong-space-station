@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "date": "2026-12-04T01:15:31.449Z",
+  "date": "2026-12-04T02:16:37.974Z",
   "historyCount": 21,
   "localCount": 4,
   "photoCount": 21,
@@ -42,11 +42,13 @@
     "museumScroll": 11849,
     "loaded": {
       "station": true,
-      "rocket": true
+      "rocket": true,
+      "command": false
     },
     "ready": {
       "station": true,
-      "rocket": true
+      "rocket": true,
+      "command": false
     }
   }
 }

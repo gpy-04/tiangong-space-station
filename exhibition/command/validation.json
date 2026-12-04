@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "Idle never grants progress; chapter loads independently",
+    "Role instructions, modelled operators, physical desk keys, locked launch and seat/field views",
+    "Inspection evidence, three station reports, safety hold, repair and interlock recheck",
+    "Weather, personnel evacuation and range safety reports gate release",
+    "Short press does not launch",
+    "Keyboard hold launches and safety hold cancels countdown",
+    "Flight can be monitored from the command seat or the field camera",
+    "Continuous space transition, textured curved Earth, command screen and mobile space view",
+    "Flight continues independently of player acknowledgement; no mid-air halt",
+    "Full launch, automatic staging, player separation confirmation, result and downloadable card",
+    "Leaving chapter pauses rendering and returning restores it",
+    "Second mission changes anomaly cause and enforces a different correct response",
+    "320/390/768/1440 widths without overflow"
+  ],
+  "errors": [],
+  "network": [],
+  "date": "2026-12-04T02:53:04.331Z"
+}
